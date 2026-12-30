@@ -1,0 +1,11 @@
+{
+  "starting_cash": 0,
+  "starting_income": 5,
+  "upgrades": [
+    {"name": "Small income station", "cost": 100, "income": 10},
+    {"name": "Training equipment", "cost": 600, "income": 20},
+    {"name": "Second station", "cost": 2500, "income": 65},
+    {"name": "Base expansion", "cost": 15000, "income": 150},
+    {"name": "Advanced station", "cost": 100000, "income": 500}
+  ]
+}
